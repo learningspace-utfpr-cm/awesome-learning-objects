@@ -22,4 +22,9 @@ List of awesome learning objects developed by students at UTFPR
   * https://github.com/learningspace-utfpr-cm/RESTFUL_APRENDIZAGEM
   * https://github.com/learningspace-utfpr-cm/routine-organizer
   * https://github.com/learningspace-utfpr-cm/set-theory-lo
+  * https://github.com/YaghoJP/objetos-de-aprendizagem
+  * https://github.com/mattokgit44/OPT016-Objeto-de-Aprendizagem
+  * https://github.com/LuizGulhermeGeron/Objetos-de-Aprendizagem
+  * https://github.com/tiagodefendi/Manual-do-Clique-Seguro
+  * https://github.com/femedici/master-git-api
 
